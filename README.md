@@ -86,8 +86,6 @@ Frontend: **http://localhost:5173**
 
 ## 📊 Project Structure
 
-## 📊 Project Structure
-
 ```
 pentoolkit/
 │
