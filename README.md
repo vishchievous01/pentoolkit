@@ -87,21 +87,43 @@ Frontend: **http://localhost:5173**
 ## 📊 Project Structure
 
 pentoolkit/
+│
+├── .gitignore                          ✅
+├── README.md                           ✅
+├── LICENSE                             ✅
+│
 ├── backend/
-│   ├── venv/
+│   ├── venv/                          (Virtual environment)
 │   ├── config/
+│   │   ├── settings.py               ✅
+│   │   ├── urls.py                   ✅
+│   │   ├── wsgi.py
+│   │   └── asgi.py
 │   ├── payloads/
-│   ├── manage.py
-│   └── requirements.txt
+│   │   ├── models.py                 ✅
+│   │   ├── views.py                  ✅
+│   │   ├── serializers.py            ✅
+│   │   ├── urls.py                   ✅
+│   │   ├── admin.py                  ✅
+│   │   ├── migrations/
+│   │   └── apps.py
+│   ├── manage.py                     ✅
+│   ├── db.sqlite3                    (Database)
+│   └── requirements.txt               ✅
 │
 └── frontend/
-├── src/
-│   ├── components/
-│   ├── App.jsx
-│   └── main.jsx
-├── package.json
-└── vite.config.js
-
+    ├── src/
+    │   ├── components/
+    │   │   ├── PayloadGenerator.jsx   ✅
+    │   │   └── MyPayloads.jsx         ✅
+    │   ├── App.jsx                    ✅
+    │   ├── index.css                  ✅
+    │   └── main.jsx                   ✅
+    ├── public/
+    ├── node_modules/
+    ├── package.json                   ✅
+    ├── vite.config.js                 ✅
+    ├── tailwind.config.js             ✅
 ---
 
 ## 📋 Available Payloads
