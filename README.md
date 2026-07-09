@@ -86,44 +86,51 @@ Frontend: **http://localhost:5173**
 
 ## 📊 Project Structure
 
+## 📊 Project Structure
+
+```
 pentoolkit/
 │
-├── .gitignore                          ✅
-├── README.md                           ✅
-├── LICENSE                             ✅
+├── .gitignore
+├── README.md
+├── LICENSE
 │
 ├── backend/
-│   ├── venv/                          (Virtual environment)
+│   ├── venv/                    # Virtual environment
 │   ├── config/
-│   │   ├── settings.py               ✅
-│   │   ├── urls.py                   ✅
-│   │   ├── wsgi.py
-│   │   └── asgi.py
-│   ├── payloads/
-│   │   ├── models.py                 ✅
-│   │   ├── views.py                  ✅
-│   │   ├── serializers.py            ✅
-│   │   ├── urls.py                   ✅
-│   │   ├── admin.py                  ✅
+│   │   ├── settings.py          # Django settings
+│   │   ├── urls.py              # URL routing
+│   │   ├── asgi.py
+│   │   └── wsgi.py
+│   ├── payloads/                # Main app
+│   │   ├── models.py            # Database models
+│   │   ├── views.py             # API endpoints
+│   │   ├── serializers.py       # DRF serializers
+│   │   ├── urls.py              # App routes
+│   │   ├── admin.py             # Admin config
 │   │   ├── migrations/
 │   │   └── apps.py
-│   ├── manage.py                     ✅
-│   ├── db.sqlite3                    (Database)
-│   └── requirements.txt               ✅
+│   ├── manage.py
+│   ├── db.sqlite3               # SQLite database
+│   └── requirements.txt
 │
 └── frontend/
     ├── src/
     │   ├── components/
-    │   │   ├── PayloadGenerator.jsx   ✅
-    │   │   └── MyPayloads.jsx         ✅
-    │   ├── App.jsx                    ✅
-    │   ├── index.css                  ✅
-    │   └── main.jsx                   ✅
+    │   │   ├── PayloadGenerator.jsx   # Main generator
+    │   │   └── MyPayloads.jsx         # User payloads
+    │   ├── App.jsx
+    │   ├── index.css
+    │   └── main.jsx
     ├── public/
     ├── node_modules/
-    ├── package.json                   ✅
-    ├── vite.config.js                 ✅
-    ├── tailwind.config.js             ✅
+    ├── package.json
+    ├── vite.config.js
+    ├── tailwind.config.js
+    ├── postcss.config.js
+    └── index.html
+```
+
 ---
 
 ## 📋 Available Payloads
