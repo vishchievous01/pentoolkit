@@ -1,16 +1,12 @@
-# React + Vite
+# PenToolKit • Frontend review
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[Project overview](../README.md) · [Frontend dependencies](package.json)
 
-Currently, two official plugins are available:
+This directory contains the user interface. Use inert sample text for visual and accessibility reviews.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Check keyboard navigation, visible focus and accessible labels for form controls.
+- Verify that long text wraps without hiding notices or controls.
+- Check that validation errors explain what went wrong without echoing sensitive input.
+- Use synthetic screenshots and review browser storage for unintended retention before sharing a test session.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Document the browser, viewport, expected behavior and observed behavior when filing a UI issue. Exclude generated material and private environment details.
