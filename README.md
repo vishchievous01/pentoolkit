@@ -1,6 +1,12 @@
-# 🛡️ PenToolKit - Penetration Testing Payload Generator
+# PenToolKit
 
-A professional full-stack web application for generating, customizing, and managing cybersecurity payloads for authorized penetration testing.
+A Django and React lab project for studying the risks of handling security test artifacts. The repository separates the [backend](backend/) from the [frontend](frontend/).
+
+## Safe review
+
+Treat generated material as untrusted. Keep the application isolated from public networks and production systems. Use inert placeholders in screenshots, tests and issue reports. Avoid placing generated content in logs, shared clipboards or public build artifacts.
+
+Reviewers can assess how the interface labels sensitive actions, whether private data persists after a session and how errors are presented without running generated material.
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
 ![Django](https://img.shields.io/badge/Django-4.2-darkgreen.svg)
